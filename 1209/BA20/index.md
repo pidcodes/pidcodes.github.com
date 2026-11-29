@@ -2,7 +2,7 @@
 layout: pid
 title: EVERY BODY
 owner: BARONDUINO
-license: MIT AND CERN-OHL-P-2.0
+license: MIT (firmware), CERN-OHL-P-2.0 (hardware)
 site: https://github.com/ymmtynk/BARONDUINO_EVERY_BODY
 source: https://github.com/ymmtynk/BARONDUINO_EVERY_BODY
 ---

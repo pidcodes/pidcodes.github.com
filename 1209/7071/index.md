@@ -3,8 +3,8 @@ layout: pid
 title: BleRiot PY32F403 RF dongle
 owner: drake.cz
 license: MIT (software), CC-BY-SA-4.0 (hardware)
-site: https://github.com/burgrp/bleriot/tree/ceb2c04afbc56a4a39e5f42b6db521dc9b0e5339/dongle/py32f403
-source: https://github.com/burgrp/bleriot/tree/ceb2c04afbc56a4a39e5f42b6db521dc9b0e5339
+site: https://github.com/burgrp/bleriot
+source: https://github.com/burgrp/bleriot
 ---
 A USB radio dongle for the BleRiot register protocol.
 The PY32F403 microcontroller controls a PAN2110 radio through three-wire SPI.

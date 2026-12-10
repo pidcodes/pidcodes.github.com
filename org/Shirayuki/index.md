@@ -2,4 +2,4 @@
 layout: org
 title: Shirayuki
 ---
-Making [Just I wanted] gadgets with pico.
+Making the small gadgets I wanted, with the Raspberry Pi Pico.

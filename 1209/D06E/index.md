@@ -6,14 +6,14 @@ license: MIT
 site: https://github.com/valeronm/spare-dongle
 source: https://github.com/valeronm/spare-dongle
 ---
-An open-source 2.4 GHz wireless keyboard receiver based on an nRF52840 board,
-currently supporting the NuPhy Air75 V2. It uses an unmodified Pro Micro
-nRF52840 board, commonly sold as a nice!nano clone, connected to the computer
-by USB-C. No additional wiring or custom PCB is required. Support for additional
-2.4 GHz keyboard protocols and hardware platforms is planned.
+An open-source USB receiver for wireless keyboards and mice, based on the
+nRF52840. It supports NuPhy 2.4G on NuPhy's QMK keyboards, and Logitech Unifying
+and Bluetooth LE keyboards and mice, one protocol at a time. It runs on the Pro
+Micro nRF52840, the SuperMini nRF52840 and the HOLYIOT nRF52840 USB dongle. No
+additional wiring or custom PCB is required.
 
 The firmware uses Zephyr and Nordic's Enhanced ShockBurst library. It presents
-USB HID interfaces for keyboard input, consumer and system controls, and
-vendor-defined diagnostics. A companion open-source tool identifies the receiver
-by VID and PID to read diagnostics and control the dongle, including measuring
-a radio noise map of the surrounding environment.
+USB HID interfaces for keyboard and mouse input, consumer and system controls,
+and vendor-defined diagnostics. An open-source terminal tool and desktop app
+find the receiver by VID and PID to read diagnostics and control it. In
+bootloader mode the board uses [PID D06F](https://pid.codes/1209/D06F/).

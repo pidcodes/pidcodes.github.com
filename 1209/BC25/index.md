@@ -6,8 +6,14 @@ license: MIT
 site: https://github.com/LeanWasTaken/bc250rx
 source: https://github.com/LeanWasTaken/bc250rx
 ---
-Firmware for the Raspberry Pi Pico W that receives a wireless Xbox or
+Open-source firmware that turns a Raspberry Pi Pico W into a wireless game
+controller receiver, built for the AMD BC-250. It connects to an Xbox or
 DualSense controller over Bluetooth and presents it to the host as a wired
-one. This ID is used while no controller is connected, when the device
-exposes only its own vendor-specific management interface (status,
-settings and reboot to bootloader).
+one, with rumble. It remembers paired controllers and has its own
+vendor-specific USB interface for status, settings and reboot to bootloader.
+As an optional build feature, it can also press the BC-250's power button
+from the controller.
+
+This ID identifies the receiver itself, which it uses while no controller is
+connected. With a controller connected it presents that controller's USB
+identity.

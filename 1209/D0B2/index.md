@@ -2,7 +2,7 @@
 layout: pid
 title: "dub+special SP-1 #2"
 owner: KiboHiFi
-license: MPL-2.0
+license: MIT
 site: https://dubspecial.com/
 source: https://github.com/roots-operator/dub-special-firmware
 ---
